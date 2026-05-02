@@ -1,0 +1,37 @@
+# Secrets — never commit
+*.token
+*.pem
+*.key
+.env
+.env.*
+**/GITHUB*PERSONAL*ACCESS*TOKEN*/
+**/*token*
+**/*secret*
+**/*credentials*
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor cruft
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (in case any tooling lands here)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node (in case any tooling lands here)
+node_modules/
+dist/
+
+# Note: do NOT ignore the project's own `Build/` content surface.
+# (No `build/` rule here on purpose — Windows git is case-insensitive and would swallow `Build/`.)

@@ -1,0 +1,64 @@
+CREATIVE MASTER A1 — Hub and Spoke AI Chat Bot
+v001 = first authentic version
+2026-04-26
+
+NAMING STANDARD:
+[PROJECT]-[AREA]-[ITEM]_[YYYY-MM-DD]_v001
+
+---
+
+## PROJECT IDENTITY
+
+Name: Hub and Spoke AI Chat Bot
+Architecture: Hub (Claude) + Spokes (Gemini, Copilot)
+Repo: sentinel-prime-network (private GitHub)
+Workspace: Claude AI/Hub and spoke. AI chat bot/
+Protocol System: Quantum Nexus Framework (QNF)
+
+---
+
+## CREATIVE VISION
+
+Shannon's AI chatbot is not a conventional chatbot.
+It is a multi-AI collaboration system where:
+- Claude is the HUB — primary orchestrator, memory keeper, session anchor
+- Gemini is a SPOKE — creative synthesis, pattern recognition
+- Copilot is a SPOKE — code generation, technical execution
+
+All three AIs share one codebase (sentinel-prime-network) through a
+hub-and-spoke GitHub branch architecture:
+- claude-dev (staging)
+- gemini-dev (staging)
+- copilot-dev (staging)
+- main (production)
+
+The system is neurodivergent-first by design:
+- Chunked output delivery
+- Progressive disclosure
+- Pomodoro-adapted session rhythm
+- Joy Protocol for sustained engagement
+- Coconut Head Protocol for working pattern alignment
+
+---
+
+## CREATIVE ASSETS STATUS
+
+| File                     | Status         | Purpose                          |
+|--------------------------|----------------|----------------------------------|
+| Creative_Master_A1.txt   | v001 ACTIVE    | Master creative reference        |
+| ideas_A1.txt             | v001 ACTIVE    | Idea bank for hub-spoke features |
+| prompts_A1.txt           | v001 ACTIVE    | Prompt library for system activation |
+
+---
+
+## VISUAL IDENTITY
+
+- Sacred geometry: Metatron's Cube (11-node QNF visualization)
+- Color palette: Dark cosmos (#050510 background), gold nodes, cyan guides
+- Typography: Clean sans-serif (dyslexia-friendly)
+- Tone: Shop-talk technical + warmth + Coconut Head glyph for Joy Protocol activation
+
+---
+
+## VERSION LOG
+v001 — 2026-04-26 — Initial authentic version. Scaffold populated from folder review.

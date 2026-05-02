@@ -1,0 +1,23 @@
+
+v001 = first authentic version
+
+
+
+
+NAMING STANDARD:
+[PROJECT]-[AREA]-[ITEM]_[YYYY-MM-DD]_v001
+
+
+
+
+
+
+
+
+
+
+
+ACTIVE FILES:
+1.
+2.
+3.

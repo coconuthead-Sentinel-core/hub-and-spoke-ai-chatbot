@@ -1,0 +1,11 @@
+v001 = first authentic version
+
+
+
+
+
+
+
+
+NAMING STANDARD:
+[PROJECT]-[AREA]-[ITEM]_[YYYY-MM-DD]_v001

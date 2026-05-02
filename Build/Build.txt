@@ -1,0 +1,28 @@
+BUILD LOG — Hub and Spoke AI Chat Bot
+v001 = first authentic version
+2026-04-26
+
+NAMING STANDARD:
+[PROJECT]-[AREA]-[ITEM]_[YYYY-MM-DD]_v001
+
+---
+
+## BUILD STATUS
+
+| Task      | File                        | Branch      | Status       |
+|-----------|-----------------------------|-------------|--------------|
+| TASK-009  | sentinel-prime-network push | claude-dev  | READY ⏳     |
+| TASK-010  | MCP server registration     | claude-dev  | NOT STARTED  |
+| TASK-011  | handoff_manager.py          | claude-dev  | NOT STARTED  |
+| TASK-012  | excel_ingestor.py           | claude-dev  | NOT STARTED  |
+| TASK-013  | file_indexer.py             | claude-dev  | NOT STARTED  |
+| TASK-014  | pdf_extractor.py            | claude-dev  | NOT STARTED  |
+| TASK-020  | dashboard.html              | claude-dev  | NOT STARTED  |
+
+## ACTIVE FILES (to populate as build progresses)
+1.
+2.
+3.
+
+## VERSION LOG
+v001 — 2026-04-26 — Scaffold populated with task map from Forge-Stack-A1 node registry.

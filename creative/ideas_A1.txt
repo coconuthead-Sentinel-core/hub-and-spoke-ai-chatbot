@@ -1,0 +1,62 @@
+IDEAS A1 — Hub and Spoke AI Chat Bot
+v001 = first authentic version
+2026-04-26
+
+NAMING STANDARD:
+[PROJECT]-[AREA]-[ITEM]_[YYYY-MM-DD]_v001
+
+---
+
+## SYSTEM IDEAS — HUB AND SPOKE ARCHITECTURE
+
+### Core Concept
+One human (Shannon) directing three AIs (Claude/Gemini/Copilot) as a unified build team.
+Claude leads. The others execute specific lanes. Handoff via HANDOFF_STATE.json.
+
+---
+
+## FEATURE IDEAS
+
+### Tier 1 — Foundation (build now)
+| Idea | Description | Priority |
+|------|-------------|----------|
+| Shared handoff state | HANDOFF_STATE.json readable by all three AIs | DO FIRST |
+| Branch discipline | claude-dev / gemini-dev / copilot-dev → main | DO FIRST |
+| Session init phrase | Activation phrase triggers full context load | DO FIRST |
+| Zone-aware responses | GREEN/YELLOW/RED drives response length and density | DO FIRST |
+
+### Tier 2 — Enhancement (after foundation)
+| Idea | Description | Priority |
+|------|-------------|----------|
+| Cross-AI context memo | Each AI writes a memo after session for the next AI to read | SCHEDULE |
+| QNF visualization panel | QuantumNexusSimulation.jsx shows live system state | SCHEDULE |
+| Pomodoro dashboard | Timer + task + zone status in one view | SCHEDULE |
+| Cognitive load meter | Real-time 1-10 slider feeds into zone routing | SCHEDULE |
+
+### Tier 3 — Vision (future)
+| Idea | Description | Priority |
+|------|-------------|----------|
+| Multi-AI debate mode | Claude + Gemini argue a design decision, Shannon judges | FUTURE |
+| Neurodivergent onboarding | System auto-detects Shannon's energy and adjusts | FUTURE |
+| Voice-to-QNF | Spoken input routes through QNF symbolic processing | FUTURE |
+| Public API | Azure OpenAI endpoint serving the hub-spoke system | FUTURE |
+
+---
+
+## IDEAS FROM EXISTING BUILDS
+
+From Oracle DevCore Sentinel (meno.txt):
+- CNO_Linter → auto-check on file save / git commit
+- A1_Lattice_Vault → fuzzy retrieval from filed knowledge
+- Sentinel_Handoff_Generator → auto-memo after pytest runs
+- Nexus_Deployment_Orchestrator → Go/No-Go gate before GitHub push
+
+From QNF v5.2.0:
+- NeurodivergentProcessingLens enum → context-aware lens switching per session state
+- CognitivePrimitiveType → Platonic solid overlays map to reasoning modes
+- MemoryZoneClassification entropy thresholds → dynamic zone migration
+
+---
+
+## VERSION LOG
+v001 — 2026-04-26 — Initial authentic version. Ideas populated from full folder review.
